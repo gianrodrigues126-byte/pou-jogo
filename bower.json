@@ -1,0 +1,17 @@
+{
+  "name": "foundation-sites-template",
+  "version": "0.0.0",
+  "main": "index.html",
+  "dependencies": {
+    "foundation-sites": "~6.3.0",
+    "motion-ui": "~1.2.2"
+  },
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "test",
+    "tests"
+  ],
+  "private": true
+}
